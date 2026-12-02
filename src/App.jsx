@@ -4,6 +4,7 @@ import QueueList from './components/QueueList'
 import { useState } from 'react'
 function App() {
   const [customerData, setCustomerData] = useState([]);
+
   return (
     <>
       <div className="flex flex-col items-center justify-center min-h-screen bg-gray-900" >
@@ -12,7 +13,7 @@ function App() {
 
           <div className="mt-8 flex items-center space-x-8">
             <QueueForm setCustomerData={setCustomerData} />
-            <QueueList customerData={customerData} />
+            <QueueList customerData={customerData} setCustomerData={setCustomerData}  />
           </div>
 
       </div>

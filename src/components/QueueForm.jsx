@@ -13,7 +13,7 @@ function QueueForm({ setCustomerData }) {
     }
     setCustomerData((previousCustomers) => [
       ...previousCustomers,
-      { id: Date.now(), name, serviceType },
+      { id: Date.now(), status: "waiting", name, serviceType },
     ]);
 
     setName("");
