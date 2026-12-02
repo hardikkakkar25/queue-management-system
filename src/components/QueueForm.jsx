@@ -18,7 +18,8 @@ function QueueForm({ setCustomerData }) {
 
     setName("");
     setServiceType("");
-  };
+    e.target.reset();
+};
 
   return (
     <div className="flex flex-col items-center justify-center bg-gray-800 p-8 rounded-lg shadow-md min-h-[300px]">
