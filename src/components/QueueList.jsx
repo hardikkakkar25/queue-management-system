@@ -35,6 +35,12 @@ function QueueList({ customerData, setCustomerData }) {
                         >
                             Remove
                         </button>
+                        <button
+                            className="ml-2 text-xs bg-yellow-600 text-white px-2 py-1 rounded cursor-pointer hover:bg-yellow-700"
+                            onClick={() => changeStatus(customer.id, customer.status === "waiting" ? "in-service" : customer.status === "in-service" ? "completed" : "completed")}
+                        >
+                            {customer.status === "waiting" ? "Start Service" : customer.status === "in-service" ? "Complete Service" : "Completed"}
+                        </button>
                     </li>
                 ))
             )}
